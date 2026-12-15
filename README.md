@@ -10,7 +10,7 @@ npm test          # unit tests with Node's built-in test runner
 npm run build     # production build in dist/
 ```
 
-`VITE_API_BASE_URL` is baked in at build time (Render sets it to `https://tt.zenirox.com` in `render.yaml`).
+`VITE_API_BASE_URL` is baked in at build time (Render sets it to `https://pncreators.in/tt` in `render.yaml`).
 The `/setup` diagnostics page exists only in `npm run dev`.
 
 See the project README and `docs/` for the full picture.
